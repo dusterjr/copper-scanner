@@ -575,25 +575,14 @@
   },
   "KXCOPPERW-26DEC0417": {
    "alerted": {
-    "5.29|YES": {
-     "key": "5.29|YES",
-     "ticker": "KXCOPPERW-26DEC0417-T5.29",
-     "strike": 5.29,
-     "side": "YES",
-     "price": 0.91,
-     "p_win": 0.960242,
-     "edge": 0.044509,
-     "max_price": 0.91,
-     "offered": 500.0
-    },
     "5.32|YES": {
      "key": "5.32|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.32",
      "strike": 5.32,
      "side": "YES",
-     "price": 0.89,
+     "price": 0.9,
      "p_win": 0.947157,
-     "edge": 0.050304,
+     "edge": 0.040857,
      "max_price": 0.9,
      "offered": 500.0
     },
@@ -602,9 +591,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.35",
      "strike": 5.35,
      "side": "YES",
-     "price": 0.87,
+     "price": 0.88,
      "p_win": 0.935581,
-     "edge": 0.057664,
+     "edge": 0.048189,
      "max_price": 0.88,
      "offered": 500.0
     },
@@ -613,9 +602,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.38",
      "strike": 5.38,
      "side": "YES",
-     "price": 0.84,
+     "price": 0.85,
      "p_win": 0.91545,
-     "edge": 0.066042,
+     "edge": 0.056525,
      "max_price": 0.86,
      "offered": 500.0
     },
@@ -624,9 +613,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.41",
      "strike": 5.41,
      "side": "YES",
-     "price": 0.81,
+     "price": 0.82,
      "p_win": 0.887771,
-     "edge": 0.066998,
+     "edge": 0.057439,
      "max_price": 0.83,
      "offered": 500.0
     },
@@ -635,9 +624,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.44",
      "strike": 5.44,
      "side": "YES",
-     "price": 0.77,
+     "price": 0.78,
      "p_win": 0.856568,
-     "edge": 0.074171,
+     "edge": 0.064556,
      "max_price": 0.8,
      "offered": 500.0
     },
@@ -646,9 +635,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.47",
      "strike": 5.47,
      "side": "YES",
-     "price": 0.73,
+     "price": 0.75,
      "p_win": 0.816306,
-     "edge": 0.072509,
+     "edge": 0.053181,
      "max_price": 0.76,
      "offered": 500.0
     },
@@ -657,9 +646,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.50",
      "strike": 5.5,
      "side": "YES",
-     "price": 0.68,
+     "price": 0.7,
      "p_win": 0.775038,
-     "edge": 0.079806,
+     "edge": 0.060338,
      "max_price": 0.72,
      "offered": 500.0
     },
@@ -668,10 +657,21 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.53",
      "strike": 5.53,
      "side": "YES",
-     "price": 0.64,
+     "price": 0.66,
      "p_win": 0.719175,
-     "edge": 0.063047,
+     "edge": 0.043467,
      "max_price": 0.66,
+     "offered": 500.0
+    },
+    "5.74|NO": {
+     "key": "5.74|NO",
+     "ticker": "KXCOPPERW-26DEC0417-T5.74",
+     "strike": 5.74,
+     "side": "NO",
+     "price": 0.71,
+     "p_win": 0.771515,
+     "edge": 0.047102,
+     "max_price": 0.71,
      "offered": 500.0
     },
     "5.77|NO": {
@@ -679,9 +679,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.77",
      "strike": 5.77,
      "side": "NO",
-     "price": 0.76,
+     "price": 0.75,
      "p_win": 0.821339,
-     "edge": 0.048571,
+     "edge": 0.058214,
      "max_price": 0.76,
      "offered": 500.0
     },
@@ -690,9 +690,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.80",
      "strike": 5.8,
      "side": "NO",
-     "price": 0.79,
+     "price": 0.78,
      "p_win": 0.857574,
-     "edge": 0.055961,
+     "edge": 0.065562,
      "max_price": 0.8,
      "offered": 500.0
     },
@@ -701,9 +701,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.83",
      "strike": 5.83,
      "side": "NO",
-     "price": 0.82,
+     "price": 0.81,
      "p_win": 0.893306,
-     "edge": 0.062974,
+     "edge": 0.072533,
      "max_price": 0.84,
      "offered": 500.0
     },
@@ -712,9 +712,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.86",
      "strike": 5.86,
      "side": "NO",
-     "price": 0.85,
+     "price": 0.84,
      "p_win": 0.917967,
-     "edge": 0.059042,
+     "edge": 0.068559,
      "max_price": 0.87,
      "offered": 500.0
     }
@@ -729,7 +729,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-11-29T10:13:49+00:00"
+  "checked_utc": "2026-11-29T19:10:56+00:00"
  },
  "pairing_replied": [
   35259757
