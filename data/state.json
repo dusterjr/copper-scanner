@@ -624,9 +624,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.44",
      "strike": 5.44,
      "side": "YES",
-     "price": 0.78,
+     "price": 0.79,
      "p_win": 0.856568,
-     "edge": 0.064556,
+     "edge": 0.054955,
      "max_price": 0.8,
      "offered": 500.0
     },
@@ -646,21 +646,21 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.50",
      "strike": 5.5,
      "side": "YES",
-     "price": 0.71,
+     "price": 0.7,
      "p_win": 0.774534,
-     "edge": 0.050121,
+     "edge": 0.059834,
      "max_price": 0.72,
      "offered": 500.0
     },
-    "5.71|NO": {
-     "key": "5.71|NO",
-     "ticker": "KXCOPPERW-26DEC0417-T5.71",
-     "strike": 5.71,
-     "side": "NO",
-     "price": 0.65,
-     "p_win": 0.714645,
-     "edge": 0.04872,
-     "max_price": 0.65,
+    "5.53|YES": {
+     "key": "5.53|YES",
+     "ticker": "KXCOPPERW-26DEC0417-T5.53",
+     "strike": 5.53,
+     "side": "YES",
+     "price": 0.66,
+     "p_win": 0.718671,
+     "edge": 0.042963,
+     "max_price": 0.66,
      "offered": 500.0
     },
     "5.74|NO": {
@@ -679,9 +679,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.77",
      "strike": 5.77,
      "side": "NO",
-     "price": 0.73,
+     "price": 0.74,
      "p_win": 0.821339,
-     "edge": 0.077542,
+     "edge": 0.067871,
      "max_price": 0.76,
      "offered": 500.0
     },
@@ -701,9 +701,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.83",
      "strike": 5.83,
      "side": "NO",
-     "price": 0.8,
+     "price": 0.81,
      "p_win": 0.893306,
-     "edge": 0.082106,
+     "edge": 0.072533,
      "max_price": 0.84,
      "offered": 500.0
     },
@@ -712,9 +712,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.86",
      "strike": 5.86,
      "side": "NO",
-     "price": 0.83,
+     "price": 0.84,
      "p_win": 0.917967,
-     "edge": 0.07809,
+     "edge": 0.068559,
      "max_price": 0.87,
      "offered": 500.0
     }
@@ -729,7 +729,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-11-28T20:52:20+00:00"
+  "checked_utc": "2026-11-29T01:58:55+00:00"
  },
  "pairing_replied": [
   35259757
