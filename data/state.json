@@ -575,36 +575,14 @@
   },
   "KXCOPPERW-26DEC0417": {
    "alerted": {
-    "5.23|YES": {
-     "key": "5.23|YES",
-     "ticker": "KXCOPPERW-26DEC0417-T5.23",
-     "strike": 5.23,
-     "side": "YES",
-     "price": 0.93,
-     "p_win": 0.978873,
-     "edge": 0.044316,
-     "max_price": 0.93,
-     "offered": 100.0
-    },
-    "5.26|YES": {
-     "key": "5.26|YES",
-     "ticker": "KXCOPPERW-26DEC0417-T5.26",
-     "strike": 5.26,
-     "side": "YES",
-     "price": 0.91,
-     "p_win": 0.976861,
-     "edge": 0.061128,
-     "max_price": 0.93,
-     "offered": 100.0
-    },
     "5.29|YES": {
      "key": "5.29|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.29",
      "strike": 5.29,
      "side": "YES",
-     "price": 0.89,
+     "price": 0.92,
      "p_win": 0.969316,
-     "edge": 0.072463,
+     "edge": 0.044164,
      "max_price": 0.92,
      "offered": 100.0
     },
@@ -613,9 +591,9 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.32",
      "strike": 5.32,
      "side": "YES",
-     "price": 0.87,
-     "p_win": 0.961268,
-     "edge": 0.083351,
+     "price": 0.9,
+     "p_win": 0.958753,
+     "edge": 0.052453,
      "max_price": 0.91,
      "offered": 100.0
     },
@@ -624,44 +602,44 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.35",
      "strike": 5.35,
      "side": "YES",
-     "price": 0.85,
-     "p_win": 0.950704,
-     "edge": 0.091779,
-     "max_price": 0.9,
-     "offered": 100.0
+     "price": 0.87,
+     "p_win": 0.946177,
+     "edge": 0.06826,
+     "max_price": 0.89,
+     "offered": 130.0
     },
     "5.38|YES": {
      "key": "5.38|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.38",
      "strike": 5.38,
      "side": "YES",
-     "price": 0.82,
-     "p_win": 0.939135,
-     "edge": 0.108803,
-     "max_price": 0.89,
-     "offered": 100.0
+     "price": 0.84,
+     "p_win": 0.928571,
+     "edge": 0.079163,
+     "max_price": 0.88,
+     "offered": 130.0
     },
     "5.41|YES": {
      "key": "5.41|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.41",
      "strike": 5.41,
      "side": "YES",
-     "price": 0.79,
-     "p_win": 0.92002,
-     "edge": 0.118407,
-     "max_price": 0.87,
-     "offered": 100.0
+     "price": 0.81,
+     "p_win": 0.906439,
+     "edge": 0.085666,
+     "max_price": 0.85,
+     "offered": 600.0
     },
     "5.44|YES": {
      "key": "5.44|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.44",
      "strike": 5.44,
      "side": "YES",
-     "price": 0.75,
-     "p_win": 0.892857,
-     "edge": 0.129732,
-     "max_price": 0.84,
-     "offered": 100.0
+     "price": 0.77,
+     "p_win": 0.873239,
+     "edge": 0.090842,
+     "max_price": 0.82,
+     "offered": 600.0
     },
     "5.47|YES": {
      "key": "5.47|YES",
@@ -669,31 +647,31 @@
      "strike": 5.47,
      "side": "YES",
      "price": 0.72,
-     "p_win": 0.862173,
-     "edge": 0.128061,
-     "max_price": 0.81,
-     "offered": 100.0
+     "p_win": 0.837022,
+     "edge": 0.10291,
+     "max_price": 0.78,
+     "offered": 600.0
     },
     "5.50|YES": {
      "key": "5.50|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.50",
      "strike": 5.5,
      "side": "YES",
-     "price": 0.68,
-     "p_win": 0.826962,
-     "edge": 0.13173,
-     "max_price": 0.77,
-     "offered": 600.0
+     "price": 0.67,
+     "p_win": 0.784205,
+     "edge": 0.098728,
+     "max_price": 0.73,
+     "offered": 500.0
     },
     "5.53|YES": {
      "key": "5.53|YES",
      "ticker": "KXCOPPERW-26DEC0417-T5.53",
      "strike": 5.53,
      "side": "YES",
-     "price": 0.63,
-     "p_win": 0.788732,
-     "edge": 0.142415,
-     "max_price": 0.73,
+     "price": 0.61,
+     "p_win": 0.72334,
+     "edge": 0.096687,
+     "max_price": 0.66,
      "offered": 500.0
     },
     "5.56|YES": {
@@ -701,10 +679,10 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.56",
      "strike": 5.56,
      "side": "YES",
-     "price": 0.57,
-     "p_win": 0.734909,
-     "edge": 0.147752,
-     "max_price": 0.67,
+     "price": 0.55,
+     "p_win": 0.646881,
+     "edge": 0.079556,
+     "max_price": 0.58,
      "offered": 500.0
     },
     "5.59|YES": {
@@ -712,44 +690,44 @@
      "ticker": "KXCOPPERW-26DEC0417-T5.59",
      "strike": 5.59,
      "side": "YES",
-     "price": 0.52,
-     "p_win": 0.662978,
-     "edge": 0.125506,
-     "max_price": 0.6,
+     "price": 0.5,
+     "p_win": 0.562374,
+     "edge": 0.044874,
+     "max_price": 0.5,
      "offered": 500.0
     },
-    "5.62|YES": {
-     "key": "5.62|YES",
-     "ticker": "KXCOPPERW-26DEC0417-T5.62",
-     "strike": 5.62,
-     "side": "YES",
-     "price": 0.47,
-     "p_win": 0.589034,
-     "edge": 0.101597,
-     "max_price": 0.53,
-     "offered": 500.0
+    "5.80|NO": {
+     "key": "5.80|NO",
+     "ticker": "KXCOPPERW-26DEC0417-T5.80",
+     "strike": 5.8,
+     "side": "NO",
+     "price": 0.83,
+     "p_win": 0.890342,
+     "edge": 0.050465,
+     "max_price": 0.84,
+     "offered": 100.0
     },
-    "5.65|YES": {
-     "key": "5.65|YES",
-     "ticker": "KXCOPPERW-26DEC0417-T5.65",
-     "strike": 5.65,
-     "side": "YES",
-     "price": 0.41,
-     "p_win": 0.516097,
-     "edge": 0.089164,
-     "max_price": 0.45,
-     "offered": 500.0
+    "5.83|NO": {
+     "key": "5.83|NO",
+     "ticker": "KXCOPPERW-26DEC0417-T5.83",
+     "strike": 5.83,
+     "side": "NO",
+     "price": 0.86,
+     "p_win": 0.922032,
+     "edge": 0.053604,
+     "max_price": 0.87,
+     "offered": 100.0
     },
-    "5.68|YES": {
-     "key": "5.68|YES",
-     "ticker": "KXCOPPERW-26DEC0417-T5.68",
-     "strike": 5.68,
-     "side": "YES",
-     "price": 0.36,
-     "p_win": 0.443662,
-     "edge": 0.067534,
-     "max_price": 0.38,
-     "offered": 5.0
+    "5.86|NO": {
+     "key": "5.86|NO",
+     "ticker": "KXCOPPERW-26DEC0417-T5.86",
+     "strike": 5.86,
+     "side": "NO",
+     "price": 0.89,
+     "p_win": 0.945674,
+     "edge": 0.048821,
+     "max_price": 0.89,
+     "offered": 100.0
     }
    },
    "acked": {},
@@ -762,7 +740,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-11-30T01:54:17+00:00"
+  "checked_utc": "2026-11-30T11:28:23+00:00"
  },
  "pairing_replied": [
   35259757
