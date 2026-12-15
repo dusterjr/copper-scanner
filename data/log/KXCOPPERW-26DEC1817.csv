@@ -24,3 +24,4 @@ run_utc,mode,method,role,strike,side,price,p_win,edge,max_price,offered,spot,spo
 2026-12-13T13:19:39+00:00,weekend,rescaled,paper,5.45,NO,0.42,0.479219,0.042167,0.42,505.0,5.464,comex
 2026-12-14T00:46:50+00:00,weekday,plain,weekday_paper,5.39,YES,0.7,0.775776,0.061076,0.72,502.0,5.49,comex
 2026-12-14T00:46:50+00:00,weekday,plain,weekday_paper,5.42,YES,0.65,0.71972,0.053795,0.66,502.0,5.49,comex
+2026-12-15T12:36:30+00:00,weekday,plain,weekday_paper,5.48,NO,0.86,0.9135,0.045072,0.86,100.0,5.295,comex
