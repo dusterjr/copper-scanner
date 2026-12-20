@@ -6,7 +6,7 @@
  "current_week": "KXCOPPERW-26DEC2413",
  "window": {
   "week": "KXCOPPERW-26DEC2413",
-  "in_window": true,
+  "in_window": false,
   "reopen_utc": "2026-12-20T23:00:00+00:00"
  },
  "weeks": {
@@ -497,7 +497,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-12-20T19:59:07+00:00"
+  "checked_utc": "2026-12-20T23:26:44+00:00"
  },
  "pairing_replied": [
   35259757
