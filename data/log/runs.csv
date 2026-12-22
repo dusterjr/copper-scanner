@@ -251,3 +251,4 @@ run_utc,week,mode,status,spot,spot_source,comex,settlement,daily_move,horizon,n_
 2026-12-21T22:32:45+00:00,KXCOPPERW-26DEC2413,weekday,ok,5.4985,comex,5.4985,5.47,1.6543,3,0,0,1,
 2026-12-22T03:52:06+00:00,KXCOPPERW-26DEC2413,weekday,ok,5.489,comex,5.489,5.47,1.645,3,2,2,1,
 2026-12-22T11:25:50+00:00,KXCOPPERW-26DEC2413,weekday,ok,5.44,comex,5.44,5.47,1.5776,2,0,0,1,
+2026-12-22T19:13:55+00:00,KXCOPPERW-26DEC2413,weekday,ok,5.47,comex,5.47,5.47,1.5776,2,1,1,1,
