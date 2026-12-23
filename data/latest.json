@@ -3,8 +3,8 @@
  "status": "ok",
  "error": null,
  "series": "KXCOPPERW",
- "run_utc": "2026-12-23T15:44:08+00:00",
- "last_ok_utc": "2026-12-23T15:44:08+00:00",
+ "run_utc": "2026-12-23T21:16:15+00:00",
+ "last_ok_utc": "2026-12-23T21:16:15+00:00",
  "week": "KXCOPPERW-26DEC2413",
  "open_utc": "2026-12-18T22:00:00+00:00",
  "close_utc": "2026-12-24T18:45:00+00:00",
@@ -16,11 +16,11 @@
  "bar": 0.04,
  "weekday_alerts": true,
  "weekday_alerts_forced": false,
- "spot": 5.438,
+ "spot": 5.49,
  "spot_source": "comex",
- "comex": 5.438,
+ "comex": 5.49,
  "comex_label": "COMEX, last price",
- "comex_time_utc": "2026-12-23T15:00:00+00:00",
+ "comex_time_utc": "2026-12-23T21:00:00+00:00",
  "settlement": 5.47,
  "settlement_week": "KXCOPPERW-26DEC1817",
  "settlement_note": "settled",
@@ -47,7 +47,7 @@
    "yes_ask": 1.0,
    "yes_bid_size": 3400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9995019920318725,
+   "p_rescaled": 1.0,
    "p_plain": 0.9995019920318725
   },
   {
@@ -207,7 +207,7 @@
    "yes_ask": 1.0,
    "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.999003984063745,
+   "p_rescaled": 0.9995019920318725,
    "p_plain": 0.9995019920318725
   },
   {
@@ -217,7 +217,7 @@
    "yes_ask": 1.0,
    "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.99800796812749,
+   "p_rescaled": 0.999003984063745,
    "p_plain": 0.9995019920318725
   },
   {
@@ -227,8 +227,8 @@
    "yes_ask": 1.0,
    "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9975099601593626,
-   "p_plain": 0.999003984063745
+   "p_rescaled": 0.9985059760956175,
+   "p_plain": 0.9995019920318725
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T4.99",
@@ -237,15 +237,15 @@
    "yes_ask": 1.0,
    "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9975099601593626,
-   "p_plain": 0.999003984063745
+   "p_rescaled": 0.99800796812749,
+   "p_plain": 0.9995019920318725
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.02",
    "strike": 5.02,
    "yes_bid": 0.97,
    "yes_ask": 1.0,
-   "yes_bid_size": 406.0,
+   "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
    "p_rescaled": 0.9975099601593626,
    "p_plain": 0.999003984063745
@@ -255,9 +255,9 @@
    "strike": 5.05,
    "yes_bid": 0.97,
    "yes_ask": 1.0,
-   "yes_bid_size": 406.0,
+   "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9970119521912351,
+   "p_rescaled": 0.9975099601593626,
    "p_plain": 0.999003984063745
   },
   {
@@ -265,10 +265,10 @@
    "strike": 5.08,
    "yes_bid": 0.97,
    "yes_ask": 1.0,
-   "yes_bid_size": 406.0,
+   "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9960159362549801,
-   "p_plain": 0.9985059760956175
+   "p_rescaled": 0.9975099601593626,
+   "p_plain": 0.999003984063745
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.11",
@@ -277,17 +277,17 @@
    "yes_ask": 1.0,
    "yes_bid_size": 400.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9940239043824701,
-   "p_plain": 0.9985059760956175
+   "p_rescaled": 0.9965139442231076,
+   "p_plain": 0.999003984063745
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.14",
    "strike": 5.14,
    "yes_bid": 0.97,
    "yes_ask": 1.0,
-   "yes_bid_size": 400.0,
+   "yes_bid_size": 406.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9885458167330677,
+   "p_rescaled": 0.9960159362549801,
    "p_plain": 0.9985059760956175
   },
   {
@@ -295,222 +295,155 @@
    "strike": 5.17,
    "yes_bid": 0.97,
    "yes_ask": 1.0,
-   "yes_bid_size": 400.0,
+   "yes_bid_size": 406.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9845617529880478,
-   "p_plain": 0.9955179282868526
+   "p_rescaled": 0.9925298804780877,
+   "p_plain": 0.9985059760956175
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.20",
    "strike": 5.2,
    "yes_bid": 0.97,
    "yes_ask": 1.0,
-   "yes_bid_size": 400.0,
+   "yes_bid_size": 406.0,
    "yes_ask_size": 0.0,
-   "p_rescaled": 0.9800796812749004,
-   "p_plain": 0.9905378486055777
+   "p_rescaled": 0.9875498007968128,
+   "p_plain": 0.9965139442231076
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.23",
    "strike": 5.23,
-   "yes_bid": 0.96,
-   "yes_ask": 0.98,
+   "yes_bid": 0.97,
+   "yes_ask": 1.0,
    "yes_bid_size": 400.0,
-   "yes_ask_size": 14.5,
-   "p_rescaled": 0.9716135458167331,
-   "p_plain": 0.9845617529880478
+   "yes_ask_size": 0.0,
+   "p_rescaled": 0.9845617529880478,
+   "p_plain": 0.9930278884462151
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.26",
    "strike": 5.26,
-   "yes_bid": 0.95,
-   "yes_ask": 0.97,
+   "yes_bid": 0.97,
+   "yes_ask": 1.0,
    "yes_bid_size": 400.0,
-   "yes_ask_size": 900.0,
-   "p_rescaled": 0.9536852589641435,
-   "p_plain": 0.9780876494023905
+   "yes_ask_size": 0.0,
+   "p_rescaled": 0.9760956175298805,
+   "p_plain": 0.9885458167330677
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.29",
    "strike": 5.29,
-   "yes_bid": 0.92,
-   "yes_ask": 0.94,
-   "yes_bid_size": 400.0,
-   "yes_ask_size": 400.0,
-   "p_rescaled": 0.9267928286852589,
-   "p_plain": 0.9611553784860558
+   "yes_bid": 0.97,
+   "yes_ask": 0.99,
+   "yes_bid_size": 400.01,
+   "yes_ask_size": 14.51,
+   "p_rescaled": 0.9666334661354582,
+   "p_plain": 0.9840637450199203
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.32",
    "strike": 5.32,
-   "yes_bid": 0.87,
-   "yes_ask": 0.9,
-   "yes_bid_size": 500.0,
-   "yes_ask_size": 406.0,
-   "p_rescaled": 0.8789840637450199,
-   "p_plain": 0.9352589641434264
+   "yes_bid": 0.97,
+   "yes_ask": 0.98,
+   "yes_bid_size": 0.01,
+   "yes_ask_size": 415.51,
+   "p_rescaled": 0.9457171314741036,
+   "p_plain": 0.9760956175298805
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.35",
    "strike": 5.35,
-   "yes_bid": 0.79,
-   "yes_ask": 0.82,
-   "yes_bid_size": 400.0,
-   "yes_ask_size": 900.0,
-   "p_rescaled": 0.8207171314741035,
-   "p_plain": 0.8909362549800797
+   "yes_bid": 0.94,
+   "yes_ask": 0.96,
+   "yes_bid_size": 900.0,
+   "yes_ask_size": 400.01,
+   "p_rescaled": 0.9088645418326693,
+   "p_plain": 0.9536852589641435
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.38",
    "strike": 5.38,
-   "yes_bid": 0.67,
-   "yes_ask": 0.71,
+   "yes_bid": 0.91,
+   "yes_ask": 0.92,
    "yes_bid_size": 500.0,
-   "yes_ask_size": 500.0,
-   "p_rescaled": 0.728585657370518,
-   "p_plain": 0.8042828685258965
+   "yes_ask_size": 0.01,
+   "p_rescaled": 0.8670318725099602,
+   "p_plain": 0.9257968127490039
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.41",
    "strike": 5.41,
-   "yes_bid": 0.54,
-   "yes_ask": 0.57,
-   "yes_bid_size": 400.0,
-   "yes_ask_size": 500.0,
-   "p_rescaled": 0.6145418326693227,
-   "p_plain": 0.6733067729083666
+   "yes_bid": 0.83,
+   "yes_ask": 0.85,
+   "yes_bid_size": 500.0,
+   "yes_ask_size": 0.01,
+   "p_rescaled": 0.7963147410358565,
+   "p_plain": 0.8690239043824701
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.44",
    "strike": 5.44,
-   "yes_bid": 0.39,
-   "yes_ask": 0.42,
-   "yes_bid_size": 406.0,
-   "yes_ask_size": 500.0,
-   "p_rescaled": 0.48705179282868527,
-   "p_plain": 0.5064741035856574
+   "yes_bid": 0.71,
+   "yes_ask": 0.74,
+   "yes_bid_size": 505.0,
+   "yes_ask_size": 400.0,
+   "p_rescaled": 0.704183266932271,
+   "p_plain": 0.7669322709163346
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.47",
    "strike": 5.47,
-   "yes_bid": 0.27,
-   "yes_ask": 0.3,
-   "yes_bid_size": 400.0,
-   "yes_ask_size": 500.0,
-   "p_rescaled": 0.3600597609561753,
-   "p_plain": 0.3371513944223108
+   "yes_bid": 0.56,
+   "yes_ask": 0.59,
+   "yes_bid_size": 506.01,
+   "yes_ask_size": 400.0,
+   "p_rescaled": 0.5866533864541832,
+   "p_plain": 0.6289840637450199
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.50",
    "strike": 5.5,
-   "yes_bid": 0.17,
-   "yes_ask": 0.2,
+   "yes_bid": 0.41,
+   "yes_ask": 0.44,
    "yes_bid_size": 400.0,
-   "yes_ask_size": 500.0,
-   "p_rescaled": 0.25697211155378485,
-   "p_plain": 0.2206175298804781
+   "yes_ask_size": 500.01,
+   "p_rescaled": 0.45069721115537853,
+   "p_plain": 0.4566733067729084
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.53",
    "strike": 5.53,
-   "yes_bid": 0.1,
-   "yes_ask": 0.13,
+   "yes_bid": 0.26,
+   "yes_ask": 0.29,
    "yes_bid_size": 400.0,
    "yes_ask_size": 500.0,
-   "p_rescaled": 0.17629482071713143,
-   "p_plain": 0.12101593625498008
+   "p_rescaled": 0.3311752988047809,
+   "p_plain": 0.3037848605577689
   },
   {
    "ticker": "KXCOPPERW-26DEC2413-T5.56",
    "strike": 5.56,
-   "yes_bid": 0.06,
-   "yes_ask": 0.08,
-   "yes_bid_size": 400.0,
-   "yes_ask_size": 400.0,
-   "p_rescaled": 0.11254980079681276,
-   "p_plain": 0.0677290836653387
+   "yes_bid": 0.16,
+   "yes_ask": 0.18,
+   "yes_bid_size": 0.01,
+   "yes_ask_size": 500.0,
+   "p_rescaled": 0.2350597609561753,
+   "p_plain": 0.1877490039840638
   }
  ],
  "bet_method": "plain",
  "compare_method": "rescaled",
- "bets": [
-  {
-   "key": "5.35|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.35",
-   "strike": 5.35,
-   "side": "YES",
-   "price": 0.82,
-   "p_win": 0.890936,
-   "edge": 0.060604,
-   "max_price": 0.84,
-   "offered": 900.0
-  },
-  {
-   "key": "5.38|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.38",
-   "strike": 5.38,
-   "side": "YES",
-   "price": 0.71,
-   "p_win": 0.804283,
-   "edge": 0.07987,
-   "max_price": 0.75,
-   "offered": 500.0
-  },
-  {
-   "key": "5.41|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.41",
-   "strike": 5.41,
-   "side": "YES",
-   "price": 0.57,
-   "p_win": 0.673307,
-   "edge": 0.08615,
-   "max_price": 0.61,
-   "offered": 500.0
-  },
-  {
-   "key": "5.44|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.44",
-   "strike": 5.44,
-   "side": "YES",
-   "price": 0.42,
-   "p_win": 0.506474,
-   "edge": 0.069422,
-   "max_price": 0.44,
-   "offered": 500.0
-  }
- ],
+ "bets": [],
  "compare": [
   {
-   "key": "5.44|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.44",
-   "strike": 5.44,
+   "key": "5.56|YES",
+   "ticker": "KXCOPPERW-26DEC2413-T5.56",
+   "strike": 5.56,
    "side": "YES",
-   "price": 0.42,
-   "p_win": 0.487052,
-   "edge": 0.05,
-   "max_price": 0.42,
-   "offered": 500.0
-  },
-  {
-   "key": "5.47|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.47",
-   "strike": 5.47,
-   "side": "YES",
-   "price": 0.3,
-   "p_win": 0.36006,
-   "edge": 0.04536,
-   "max_price": 0.3,
-   "offered": 500.0
-  },
-  {
-   "key": "5.50|YES",
-   "ticker": "KXCOPPERW-26DEC2413-T5.50",
-   "strike": 5.5,
-   "side": "YES",
-   "price": 0.2,
-   "p_win": 0.256972,
-   "edge": 0.045772,
-   "max_price": 0.2,
+   "price": 0.18,
+   "p_win": 0.23506,
+   "edge": 0.044728,
+   "max_price": 0.18,
    "offered": 500.0
   }
  ],

@@ -486,52 +486,7 @@
    "method": "plain"
   },
   "KXCOPPERW-26DEC2413": {
-   "alerted": {
-    "5.35|YES": {
-     "key": "5.35|YES",
-     "ticker": "KXCOPPERW-26DEC2413-T5.35",
-     "strike": 5.35,
-     "side": "YES",
-     "price": 0.82,
-     "p_win": 0.890936,
-     "edge": 0.060604,
-     "max_price": 0.84,
-     "offered": 900.0
-    },
-    "5.38|YES": {
-     "key": "5.38|YES",
-     "ticker": "KXCOPPERW-26DEC2413-T5.38",
-     "strike": 5.38,
-     "side": "YES",
-     "price": 0.71,
-     "p_win": 0.804283,
-     "edge": 0.07987,
-     "max_price": 0.75,
-     "offered": 500.0
-    },
-    "5.41|YES": {
-     "key": "5.41|YES",
-     "ticker": "KXCOPPERW-26DEC2413-T5.41",
-     "strike": 5.41,
-     "side": "YES",
-     "price": 0.57,
-     "p_win": 0.673307,
-     "edge": 0.08615,
-     "max_price": 0.61,
-     "offered": 500.0
-    },
-    "5.44|YES": {
-     "key": "5.44|YES",
-     "ticker": "KXCOPPERW-26DEC2413-T5.44",
-     "strike": 5.44,
-     "side": "YES",
-     "price": 0.42,
-     "p_win": 0.506474,
-     "edge": 0.069422,
-     "max_price": 0.44,
-     "offered": 500.0
-    }
-   },
+   "alerted": {},
    "acked": {},
    "summary_sent": true,
    "method": "plain"
@@ -542,7 +497,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-12-23T15:44:08+00:00"
+  "checked_utc": "2026-12-23T21:16:15+00:00"
  },
  "pairing_replied": [
   35259757
