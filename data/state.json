@@ -487,16 +487,16 @@
   },
   "KXCOPPERW-26DEC2413": {
    "alerted": {
-    "5.44|YES": {
-     "key": "5.44|YES",
-     "ticker": "KXCOPPERW-26DEC2413-T5.44",
-     "strike": 5.44,
+    "5.47|YES": {
+     "key": "5.47|YES",
+     "ticker": "KXCOPPERW-26DEC2413-T5.47",
+     "strike": 5.47,
      "side": "YES",
-     "price": 0.59,
-     "p_win": 0.651047,
-     "edge": 0.044114,
-     "max_price": 0.59,
-     "offered": 200.0
+     "price": 0.56,
+     "p_win": 0.619831,
+     "edge": 0.042583,
+     "max_price": 0.56,
+     "offered": 400.0
     }
    },
    "acked": {},
@@ -509,7 +509,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-12-22T19:13:55+00:00"
+  "checked_utc": "2026-12-23T00:24:51+00:00"
  },
  "pairing_replied": [
   35259757
