@@ -487,26 +487,48 @@
   },
   "KXCOPPERW-26DEC2413": {
    "alerted": {
+    "5.41|NO": {
+     "key": "5.41|NO",
+     "ticker": "KXCOPPERW-26DEC2413-T5.41",
+     "strike": 5.41,
+     "side": "NO",
+     "price": 0.03,
+     "p_win": 0.079642,
+     "edge": 0.047605,
+     "max_price": 0.03,
+     "offered": 400.0
+    },
     "5.44|NO": {
      "key": "5.44|NO",
      "ticker": "KXCOPPERW-26DEC2413-T5.44",
      "strike": 5.44,
      "side": "NO",
-     "price": 0.09,
-     "p_win": 0.152812,
-     "edge": 0.057079,
-     "max_price": 0.1,
-     "offered": 1.0
+     "price": 0.03,
+     "p_win": 0.143355,
+     "edge": 0.111318,
+     "max_price": 0.09,
+     "offered": 400.0
     },
-    "5.50|YES": {
-     "key": "5.50|YES",
+    "5.47|NO": {
+     "key": "5.47|NO",
+     "ticker": "KXCOPPERW-26DEC2413-T5.47",
+     "strike": 5.47,
+     "side": "NO",
+     "price": 0.03,
+     "p_win": 0.251867,
+     "edge": 0.21983,
+     "max_price": 0.2,
+     "offered": 410.0
+    },
+    "5.50|NO": {
+     "key": "5.50|NO",
      "ticker": "KXCOPPERW-26DEC2413-T5.50",
      "strike": 5.5,
-     "side": "YES",
-     "price": 0.52,
-     "p_win": 0.587855,
-     "edge": 0.050383,
-     "max_price": 0.53,
+     "side": "NO",
+     "price": 0.15,
+     "p_win": 0.399204,
+     "edge": 0.240279,
+     "max_price": 0.34,
      "offered": 400.0
     },
     "5.53|YES": {
@@ -514,22 +536,22 @@
      "ticker": "KXCOPPERW-26DEC2413-T5.53",
      "strike": 5.53,
      "side": "YES",
-     "price": 0.28,
-     "p_win": 0.414634,
-     "edge": 0.120522,
-     "max_price": 0.35,
-     "offered": 500.0
+     "price": 0.04,
+     "p_win": 0.432056,
+     "edge": 0.389368,
+     "max_price": 0.37,
+     "offered": 353.15
     },
     "5.56|YES": {
      "key": "5.56|YES",
      "ticker": "KXCOPPERW-26DEC2413-T5.56",
      "strike": 5.56,
      "side": "YES",
-     "price": 0.14,
-     "p_win": 0.28223,
-     "edge": 0.133802,
-     "max_price": 0.22,
-     "offered": 500.0
+     "price": 0.02,
+     "p_win": 0.290692,
+     "edge": 0.26932,
+     "max_price": 0.23,
+     "offered": 0.01
     }
    },
    "acked": {},
@@ -542,7 +564,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-12-24T10:09:21+00:00"
+  "checked_utc": "2026-12-24T17:41:04+00:00"
  },
  "pairing_replied": [
   35259757
