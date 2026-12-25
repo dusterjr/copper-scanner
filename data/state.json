@@ -3,86 +3,13 @@
   "since": null,
   "alerted": false
  },
- "current_week": "KXCOPPERW-26DEC2413",
+ "current_week": "KXCOPPERW-26DEC3117",
  "window": {
-  "week": "KXCOPPERW-26DEC2413",
-  "in_window": false,
-  "reopen_utc": "2026-12-20T23:00:00+00:00"
+  "week": "KXCOPPERW-26DEC3117",
+  "in_window": true,
+  "reopen_utc": "2026-12-27T23:00:00+00:00"
  },
  "weeks": {
-  "KXCOPPERW-26NOV2017": {
-   "alerted": {
-    "5.39|NO": {
-     "key": "5.39|NO",
-     "ticker": "KXCOPPERW-26NOV2017-T5.39",
-     "strike": 5.39,
-     "side": "NO",
-     "price": 0.01,
-     "p_win": 0.144512,
-     "edge": 0.133819,
-     "max_price": 0.09,
-     "offered": 5.0
-    },
-    "5.42|NO": {
-     "key": "5.42|NO",
-     "ticker": "KXCOPPERW-26NOV2017-T5.42",
-     "strike": 5.42,
-     "side": "NO",
-     "price": 0.01,
-     "p_win": 0.255791,
-     "edge": 0.245098,
-     "max_price": 0.2,
-     "offered": 14.0
-    },
-    "5.45|NO": {
-     "key": "5.45|NO",
-     "ticker": "KXCOPPERW-26NOV2017-T5.45",
-     "strike": 5.45,
-     "side": "NO",
-     "price": 0.04,
-     "p_win": 0.405841,
-     "edge": 0.363153,
-     "max_price": 0.34,
-     "offered": 655.0
-    },
-    "5.48|NO": {
-     "key": "5.48|NO",
-     "ticker": "KXCOPPERW-26NOV2017-T5.48",
-     "strike": 5.48,
-     "side": "NO",
-     "price": 0.04,
-     "p_win": 0.578046,
-     "edge": 0.535358,
-     "max_price": 0.52,
-     "offered": 600.0
-    },
-    "5.51|NO": {
-     "key": "5.51|NO",
-     "ticker": "KXCOPPERW-26NOV2017-T5.51",
-     "strike": 5.51,
-     "side": "NO",
-     "price": 0.08,
-     "p_win": 0.713998,
-     "edge": 0.628846,
-     "max_price": 0.65,
-     "offered": 100.0
-    },
-    "5.54|NO": {
-     "key": "5.54|NO",
-     "ticker": "KXCOPPERW-26NOV2017-T5.54",
-     "strike": 5.54,
-     "side": "NO",
-     "price": 0.42,
-     "p_win": 0.833837,
-     "edge": 0.396785,
-     "max_price": 0.78,
-     "offered": 100.0
-    }
-   },
-   "acked": {},
-   "summary_sent": true,
-   "method": "plain"
-  },
   "KXCOPPERW-26NOV2714": {
    "alerted": {
     "5.39|NO": {
@@ -557,6 +484,12 @@
    "acked": {},
    "summary_sent": true,
    "method": "plain"
+  },
+  "KXCOPPERW-26DEC3117": {
+   "alerted": {},
+   "acked": {},
+   "summary_sent": true,
+   "method": "plain"
   }
  },
  "telegram": {
@@ -564,7 +497,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2026-12-25T17:40:32+00:00"
+  "checked_utc": "2026-12-25T22:46:43+00:00"
  },
  "pairing_replied": [
   35259757
