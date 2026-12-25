@@ -261,3 +261,4 @@ run_utc,week,mode,status,spot,spot_source,comex,settlement,daily_move,horizon,n_
 2026-12-24T17:41:04+00:00,KXCOPPERW-26DEC2413,weekday,ok,5.5155,comex,5.5155,5.47,1.2519,1,6,6,1,
 2026-12-24T22:46:50+00:00,KXCOPPERW-26DEC2413,,waiting,,,,,,,,,0,Next week's copper contracts aren't open yet.
 2026-12-25T03:00:33+00:00,KXCOPPERW-26DEC2413,,waiting,,,,,,,,,0,Next week's copper contracts aren't open yet.
+2026-12-25T10:18:18+00:00,KXCOPPERW-26DEC2413,,waiting,,,,,,,,,0,Next week's copper contracts aren't open yet.

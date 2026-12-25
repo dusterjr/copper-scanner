@@ -3,7 +3,7 @@
  "status": "waiting",
  "error": "Next week's copper contracts aren't open yet.",
  "series": "KXCOPPERW",
- "run_utc": "2026-12-25T03:00:33+00:00",
+ "run_utc": "2026-12-25T10:18:18+00:00",
  "last_ok_utc": "2026-12-24T17:41:04+00:00",
  "week": "KXCOPPERW-26DEC2413",
  "open_utc": "2026-12-18T22:00:00+00:00",
