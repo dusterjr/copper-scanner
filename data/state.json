@@ -3,185 +3,13 @@
   "since": null,
   "alerted": false
  },
- "current_week": "KXCOPPERW-26DEC3117",
+ "current_week": "KXCOPPERW-27JAN0817",
  "window": {
-  "week": "KXCOPPERW-26DEC3117",
-  "in_window": false,
-  "reopen_utc": "2026-12-27T23:00:00+00:00"
+  "week": "KXCOPPERW-27JAN0817",
+  "in_window": true,
+  "reopen_utc": "2027-01-03T23:00:00+00:00"
  },
  "weeks": {
-  "KXCOPPERW-26NOV2714": {
-   "alerted": {
-    "5.39|NO": {
-     "key": "5.39|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.39",
-     "strike": 5.39,
-     "side": "NO",
-     "price": 0.04,
-     "p_win": 0.084925,
-     "edge": 0.042237,
-     "max_price": 0.04,
-     "offered": 600.0
-    },
-    "5.42|NO": {
-     "key": "5.42|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.42",
-     "strike": 5.42,
-     "side": "NO",
-     "price": 0.04,
-     "p_win": 0.151256,
-     "edge": 0.108568,
-     "max_price": 0.1,
-     "offered": 600.0
-    },
-    "5.45|NO": {
-     "key": "5.45|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.45",
-     "strike": 5.45,
-     "side": "NO",
-     "price": 0.04,
-     "p_win": 0.260302,
-     "edge": 0.217614,
-     "max_price": 0.2,
-     "offered": 600.0
-    },
-    "5.48|NO": {
-     "key": "5.48|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.48",
-     "strike": 5.48,
-     "side": "NO",
-     "price": 0.05,
-     "p_win": 0.411055,
-     "edge": 0.35773,
-     "max_price": 0.35,
-     "offered": 600.0
-    },
-    "5.51|NO": {
-     "key": "5.51|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.51",
-     "strike": 5.51,
-     "side": "NO",
-     "price": 0.05,
-     "p_win": 0.58593,
-     "edge": 0.532605,
-     "max_price": 0.52,
-     "offered": 500.0
-    },
-    "5.54|NO": {
-     "key": "5.54|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.54",
-     "strike": 5.54,
-     "side": "NO",
-     "price": 0.07,
-     "p_win": 0.717085,
-     "edge": 0.642528,
-     "max_price": 0.66,
-     "offered": 500.0
-    },
-    "5.57|NO": {
-     "key": "5.57|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.57",
-     "strike": 5.57,
-     "side": "NO",
-     "price": 0.12,
-     "p_win": 0.838693,
-     "edge": 0.711301,
-     "max_price": 0.78,
-     "offered": 500.0
-    },
-    "5.60|NO": {
-     "key": "5.60|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.60",
-     "strike": 5.6,
-     "side": "NO",
-     "price": 0.22,
-     "p_win": 0.906533,
-     "edge": 0.674521,
-     "max_price": 0.85,
-     "offered": 500.0
-    },
-    "5.63|NO": {
-     "key": "5.63|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.63",
-     "strike": 5.63,
-     "side": "NO",
-     "price": 0.38,
-     "p_win": 0.952261,
-     "edge": 0.555769,
-     "max_price": 0.9,
-     "offered": 100.0
-    },
-    "5.66|NO": {
-     "key": "5.66|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.66",
-     "strike": 5.66,
-     "side": "NO",
-     "price": 0.56,
-     "p_win": 0.975377,
-     "edge": 0.398129,
-     "max_price": 0.93,
-     "offered": 100.0
-    },
-    "5.69|NO": {
-     "key": "5.69|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.69",
-     "strike": 5.69,
-     "side": "NO",
-     "price": 0.73,
-     "p_win": 0.986432,
-     "edge": 0.242635,
-     "max_price": 0.94,
-     "offered": 100.0
-    },
-    "5.72|NO": {
-     "key": "5.72|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.72",
-     "strike": 5.72,
-     "side": "NO",
-     "price": 0.79,
-     "p_win": 0.991457,
-     "edge": 0.189844,
-     "max_price": 0.94,
-     "offered": 1.0
-    },
-    "5.75|NO": {
-     "key": "5.75|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.75",
-     "strike": 5.75,
-     "side": "NO",
-     "price": 0.93,
-     "p_win": 0.994472,
-     "edge": 0.059915,
-     "max_price": 0.95,
-     "offered": 100.0
-    },
-    "5.78|NO": {
-     "key": "5.78|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.78",
-     "strike": 5.78,
-     "side": "NO",
-     "price": 0.94,
-     "p_win": 0.99799,
-     "edge": 0.054042,
-     "max_price": 0.95,
-     "offered": 1.0
-    },
-    "5.81|NO": {
-     "key": "5.81|NO",
-     "ticker": "KXCOPPERW-26NOV2714-T5.81",
-     "strike": 5.81,
-     "side": "NO",
-     "price": 0.95,
-     "p_win": 0.998492,
-     "edge": 0.045167,
-     "max_price": 0.95,
-     "offered": 1.0
-    }
-   },
-   "acked": {},
-   "summary_sent": true,
-   "method": "plain"
-  },
   "KXCOPPERW-26DEC0417": {
    "alerted": {
     "5.56|NO": {
@@ -546,6 +374,123 @@
    "acked": {},
    "summary_sent": true,
    "method": "plain"
+  },
+  "KXCOPPERW-27JAN0817": {
+   "alerted": {
+    "5.75|YES": {
+     "key": "5.75|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.75",
+     "strike": 5.75,
+     "side": "YES",
+     "price": 0.89,
+     "p_win": 0.938806,
+     "edge": 0.041953,
+     "max_price": 0.89,
+     "offered": 6.0
+    },
+    "5.78|YES": {
+     "key": "5.78|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.78",
+     "strike": 5.78,
+     "side": "YES",
+     "price": 0.86,
+     "p_win": 0.9199,
+     "edge": 0.051472,
+     "max_price": 0.87,
+     "offered": 6.0
+    },
+    "5.81|YES": {
+     "key": "5.81|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.81",
+     "strike": 5.81,
+     "side": "YES",
+     "price": 0.83,
+     "p_win": 0.895522,
+     "edge": 0.055645,
+     "max_price": 0.84,
+     "offered": 506.0
+    },
+    "5.84|YES": {
+     "key": "5.84|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.84",
+     "strike": 5.84,
+     "side": "YES",
+     "price": 0.79,
+     "p_win": 0.868657,
+     "edge": 0.067044,
+     "max_price": 0.81,
+     "offered": 6.0
+    },
+    "5.87|YES": {
+     "key": "5.87|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.87",
+     "strike": 5.87,
+     "side": "YES",
+     "price": 0.75,
+     "p_win": 0.835821,
+     "edge": 0.072696,
+     "max_price": 0.78,
+     "offered": 506.0
+    },
+    "5.90|YES": {
+     "key": "5.90|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.90",
+     "strike": 5.9,
+     "side": "YES",
+     "price": 0.7,
+     "p_win": 0.799005,
+     "edge": 0.084305,
+     "max_price": 0.74,
+     "offered": 506.0
+    },
+    "5.93|YES": {
+     "key": "5.93|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.93",
+     "strike": 5.93,
+     "side": "YES",
+     "price": 0.65,
+     "p_win": 0.751244,
+     "edge": 0.085319,
+     "max_price": 0.69,
+     "offered": 506.0
+    },
+    "5.96|YES": {
+     "key": "5.96|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.96",
+     "strike": 5.96,
+     "side": "YES",
+     "price": 0.59,
+     "p_win": 0.691542,
+     "edge": 0.084609,
+     "max_price": 0.63,
+     "offered": 500.0
+    },
+    "5.99|YES": {
+     "key": "5.99|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T5.99",
+     "strike": 5.99,
+     "side": "YES",
+     "price": 0.54,
+     "p_win": 0.625871,
+     "edge": 0.068483,
+     "max_price": 0.56,
+     "offered": 500.0
+    },
+    "6.02|YES": {
+     "key": "6.02|YES",
+     "ticker": "KXCOPPERW-27JAN0817-T6.02",
+     "strike": 6.02,
+     "side": "YES",
+     "price": 0.48,
+     "p_win": 0.552736,
+     "edge": 0.055264,
+     "max_price": 0.49,
+     "offered": 500.0
+    }
+   },
+   "acked": {},
+   "summary_sent": true,
+   "method": "plain"
   }
  },
  "telegram": {
@@ -553,7 +498,7 @@
   "token_looks_valid": true,
   "chat_id_set": true,
   "last_error": null,
-  "checked_utc": "2027-01-01T16:39:32+00:00"
+  "checked_utc": "2027-01-01T22:40:42+00:00"
  },
  "pairing_replied": [
   35259757
